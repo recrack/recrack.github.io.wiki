@@ -9,3 +9,8 @@
 
 ### BFS
 * [미로탐색](https://www.acmicpc.net/problem/2178)
+
+* DFS, brute force, DP
+ * [1,2,3 더하기](https://www.acmicpc.net/problem/9095)
+
+### Floyd
