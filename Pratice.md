@@ -13,7 +13,8 @@
 * [미로탐색](https://www.acmicpc.net/problem/2178)
 * [나이트의 이동](https://www.acmicpc.net/problem/7562)
 
-* DFS, brute force, DP
+### DFS, Brute force, DP
  * [1,2,3 더하기](https://www.acmicpc.net/problem/9095)
 
 ### Floyd
+* [플로이드](https://www.acmicpc.net/problem/11404)
